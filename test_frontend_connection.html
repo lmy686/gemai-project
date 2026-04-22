@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>测试前端连接</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <h1>测试文案生成API</h1>
+    <button onclick="testAPI()">点击测试</button>
+    <div id="result"></div>
+
+    <script>
+        async function testAPI() {
+            const resultDiv = document.getElementById('result');
+            resultDiv.innerHTML = '正在测试...';
+            
+            try {
+                const response = await fetch('http://localhost:8000/api/v1/content/generate', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        content_type: "电商详情",
+                        product_info: {
+                            gem_type: "培育钻石",
+                            jewelry_type: "钻戒",
+                            gem_size: "1克拉",
+                            metal: "18K金"
+                        },
+                        target_audience: "25-40岁女性",
+                        tone: "高端",
+                        length: "中"
+                    })
+                });
+                
+                const data = await response.json();
+                resultDiv.innerHTML = '<h2>成功！</h2><pre>' + JSON.stringify(data, null, 2) + '</pre>';
+            } catch (error) {
+                resultDiv.innerHTML = '<h2>失败！</h2><p>' + error.message + '</p>';
+            }
+        }
+    </script>
+</body>
+</html>

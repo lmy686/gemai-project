@@ -1,0 +1,56 @@
+═══════════════════════════════════════════════════════
+  GemAI 智创 - 人工培育宝石 AI 智能体
+═══════════════════════════════════════════════════════
+
+📁 项目已创建完成！所有文件都在当前目录下。
+
+📋 重要文件位置：
+├─ START_GUIDE.md          ← 详细启动指南（推荐先看这个）
+├─ README.md               ← 项目说明
+├─ backend/main.py         ← 后端入口文件
+├─ frontend/src/App.tsx    ← 前端主应用
+└─ .env.example            ← 环境变量模板
+
+🔧 需要安装的软件：
+1. Python 3.10+  → https://www.python.org/downloads/
+2. Node.js 18+   → https://nodejs.org/
+
+⚙️ 配置步骤：
+1. 复制 .env.example 为 .env
+2. 在 .env 中填入你的 OpenAI API Key
+3. 获取 API Key: https://platform.openai.com/
+
+🚀 启动命令：
+
+【后端】
+cd backend
+pip install -r ../requirements.txt
+python main.py
+
+【前端】（新开一个终端）
+cd frontend
+npm install
+npm run dev
+
+🌐 访问地址：
+前端: http://localhost:3000
+后端: http://localhost:8000
+API文档: http://localhost:8000/docs
+
+💎 六大核心功能：
+1. AI 珠宝效果图生成 - 10秒出4K高清商用图
+2. AI 宝石定制设计 - 智能推荐最优方案
+3. AI 珠宝修图/精修 - 一键商业级优化
+4. AI 文案+带货 - 全渠道高转化文案
+5. AI 3D 建模 - 工业级开模打版
+6. AI 鉴宝/智能分类 - 快速识别鉴定
+
+📖 更多文档：
+- API 接口文档: docs/API.md
+- 部署指南: docs/DEPLOYMENT.md
+- 项目结构: PROJECT_STRUCTURE.md
+
+═══════════════════════════════════════════════════════
+提示：在 VS Code 左侧文件浏览器中可以看到所有文件
+双击文件即可打开查看代码
+═══════════════════════════════════════════════════════
